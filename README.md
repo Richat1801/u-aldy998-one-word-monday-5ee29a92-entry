@@ -8,7 +8,7 @@ One word that sums up Monday: **Again**. A deterministic Node program that write
 
 ## The word
 
-A Monday is "here we go again" — the repetition itself. Of the 12 candidates judged against the brief (one word about a Monday; a feeling recognised at once; fresh, not obvious; wit or warmth; works alone), **Again** lands hardest: it is the feeling, not a label for the day. Runner-up: **Snooze** (the snooze-button ritual). The full judged bank of 12 words lives in `main.ts` with a one-line reason each.
+A Monday is "here we go again" — the repetition itself. Of the 15 candidates judged against the brief (one word about a Monday; a feeling recognised at once; fresh, not obvious; wit or warmth; works alone), **Again** lands hardest: it is the feeling, not a label for the day. Runner-up: **Snooze** (the snooze-button ritual); the finisher round added **Mondaying** (63), **Rerun** (62) and **Autopilot** (55) — all scored below Again's 70, so the winner stands. The full judged bank of 15 words lives in `main.ts` with a one-line reason each.
 
 ## Run it
 

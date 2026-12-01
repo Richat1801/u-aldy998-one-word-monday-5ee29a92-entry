@@ -38,6 +38,18 @@ const BANK: string[] = [
   "Groundhog",
   // 12. "Commute" — concrete Monday, but a flat label, low wit.
   "Commute",
+  // Finisher round (1 Dec): 3 more candidates, judged honestly against
+  // the same five criteria (weights 5/4/3/2/1, max 75). None beats
+  // "Again" (70), so the winner is unchanged.
+  // 13. "Mondaying" — 63. Verbing the day: fresh and witty, but needs a
+  // beat to parse, so it lands a shade slower than "Again".
+  "Mondaying",
+  // 14. "Rerun" — 62. Every Monday is a rerun of the same episode;
+  // dry and instant, but a label for the loop rather than the feeling.
+  "Rerun",
+  // 15. "Autopilot" — 55. Monday run on autopilot; concrete, but the
+  // word itself is familiar and the wit is thin.
+  "Autopilot",
 ];
 
 const word: string = readFileSync(
